@@ -1,0 +1,80 @@
+/* GLOBAL STYLES*/
+/* Padding below the footer and lighter body text */
+
+
+/* Personalización de la barra de navegación */
+.mi-navbar {
+  background-color: #324452; /* azul */
+}
+
+
+body {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: #5d1919; /* azul principal para el texto */
+  font-family: 'Typewriter Condensed', sans-serif;
+}
+
+/* CUSTOMIZE THE CAROUSEL*/
+
+/* Carousel base class*/
+.carousel {
+  margin-bottom: 4rem;
+}
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+  color: #27315a; /* azul brillante para captions */
+}
+
+.carousel-item {
+  height: 32rem;
+}
+
+
+/* MARKETING CONTENT*/
+.marketing .col-lg-4 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #181c4a; /* azul intermedio */
+}
+
+.marketing .col-lg-4 p {
+  margin-right: .75rem;
+  margin-left: .75rem;
+  color: #234471; /* azul más fuerte para párrafos */
+}
+
+
+/* Featurettes*/
+.featurette-divider {
+  margin: 5rem 0;
+  border-color: #140d94; /* azul para divider */
+}
+
+.featurette-heading {
+  letter-spacing: -.05rem;
+  font-family: 'Birds of Paradise', cursive;
+  color: #444f82;
+}
+
+
+/* RESPONSIVE CSS*/
+@media (min-width: 40em) {
+  .carousel-caption p {
+    margin-bottom: 1.25rem;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    color: #551414;
+  }
+
+  .featurette-heading {
+    font-size: 50px;
+  }
+}
+
+@media (min-width: 62em) {
+  .featurette-heading {
+    margin-top: 7rem;
+  }
+}
